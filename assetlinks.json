@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.majestic_chess_app_1.twa",
+        "sha256_cert_fingerprints": ["8B:6B:DF:7C:8B:92:80:8D:38:9C:AF:6D:F2:9F:94:B5:46:07:D2:0C:B7:13:71:22:04:91:07:D2:EE:1E:68:30"]
+      }
+    }]
